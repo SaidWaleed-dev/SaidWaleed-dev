@@ -1,61 +1,68 @@
 <h1 align="center">Hi 👋, I'm Said Waleed</h1>
-<h3 align="center">Full Stack Developer | React & ASP.NET Core</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=500&lines=Problem+Solver;React+Developer;ASP.NET+Core+Backend;Always+Learning" />
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=600&size=24&lines=Full+Stack+Developer;React+Developer;ASP.NET+Core+Backend;Problem+Solver;Always+Learning" />
 </p>
 
 <p align="center">
-🌐 Portfolio: <a href="https://saidwaleed.netlify.app/">https://saidwaleed.netlify.app/</a>
+  🌐 <b>Portfolio:</b> <a href="https://saidwaleed.netlify.app/">https://saidwaleed.netlify.app/</a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saidwaleed&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=saidwaleed&label=Profile%20Views&color=blueviolet&style=flat" />
 </p>
 
 ---
 
 ## 🧑‍💻 About Me
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=550&lines=I+love+building+web+applications;I+enjoy+solving+coding+problems;I+care+about+clean+code" />
+</p>
+
 - 💻 Full Stack Developer (React & ASP.NET Core)  
-- 🧠 Interested in Problem Solving & Algorithms  
-- 📚 Strong in OOP & Data Structures  
-- 🚀 Always learning and improving  
+- 🧠 Passionate about Problem Solving & Algorithms  
+- 📚 Strong foundation in OOP & Data Structures  
+- 🚀 Continuously learning new technologies  
 
 ---
 
 ## 🚀 Tech Stack
 
 ### 🧾 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,js,cpp,sql" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,js,cpp,sql&perline=6" />
 </p>
 
 ### 🎨 Frontend
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,html,css,bootstrap&perline=6" />
 </p>
 
 ### ⚙ Backend
-<p>
-  <img src="https://skillicons.dev/icons?i=dotnet" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet&perline=6" />
 </p>
 
 ### 🛠 Tools
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&perline=6" />
 </p>
 
 ---
 
 ## 📌 Current Focus
-- Solving problems on LeetCode  
-- Building Full Stack Projects  
-- Learning Advanced .NET & React  
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=550&lines=Solving+LeetCode+Problems;Building+Full+Stack+Projects;Learning+Advanced+.NET+and+React" />
+</p>
 
 ---
 
+
 ## 📫 Connect With Me
-<p>
+
+<p align="center">
   <a href="https://github.com/saidwaleed">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
