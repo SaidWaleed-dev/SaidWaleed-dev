@@ -63,13 +63,14 @@
 ## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/saidwaleed">
+  <a href="https://github.com/SaidWaleed-dev">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
-  <a href="https://linkedin.com">
+  <a href="https://linkedin.com/in/said-waleed">
     <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
   <a href="https://saidwaleed.netlify.app/">
-    <img src="https://skillicons.dev/icons?i=html" />
+    <img src="https://skillicons.dev/icons?i=netlify" />
   </a>
 </p>
+
