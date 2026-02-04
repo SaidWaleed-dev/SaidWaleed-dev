@@ -2,7 +2,15 @@
 <h3 align="center">Full Stack Developer | React & ASP.NET Core</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saidwaleed&label=Profile%20views&color=0e75b6&style=flat" alt="views" />
+  <img src="https://readme-typing-svg.herokuapp.com?center=true&vCenter=true&width=500&lines=Problem+Solver;React+Developer;ASP.NET+Core+Backend;Always+Learning" />
+</p>
+
+<p align="center">
+🌐 Portfolio: <a href="https://saidwaleed.netlify.app/">https://saidwaleed.netlify.app/</a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=saidwaleed&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
 ---
@@ -46,24 +54,15 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saidwaleed&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saidwaleed&theme=tokyonight" />
-</p>
-
----
-
 ## 📫 Connect With Me
 <p>
   <a href="https://github.com/saidwaleed">
     <img src="https://skillicons.dev/icons?i=github" />
   </a>
-  <a href="https://linkedin.com/in/said-waleed">
+  <a href="https://linkedin.com">
     <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  <a href="https://saidwaleed.netlify.app/">
+    <img src="https://skillicons.dev/icons?i=html" />
   </a>
 </p>
